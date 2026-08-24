@@ -3,7 +3,7 @@ module github.com/project-flogo/services/flow-state
 go 1.18
 
 require (
-	github.com/gorilla/websocket v1.5.0
+	github.com/gorilla/websocket v1.5.3
 	github.com/julienschmidt/httprouter v1.3.0
 	github.com/lib/pq v1.10.7
 	github.com/project-flogo/core v1.6.4
